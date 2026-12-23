@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="description" content="Bylampa TV — a calm, cinematic launcher for Bylampa on Samsung Tizen TVs.">
+  <title>Bylampa TV</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <!-- ambient background -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg-glow g1"></div>
+    <div class="bg-glow g2"></div>
+    <div class="bg-glow g3"></div>
+    <div class="bg-grain"></div>
+  </div>
+
+  <!-- boot splash -->
+  <section id="boot" class="boot">
+    <div class="boot-mark">
+      <svg viewBox="0 0 64 64" width="100%" height="100%" aria-hidden="true">
+        <defs>
+          <linearGradient id="bmg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#FFE0B4"/><stop offset=".45" stop-color="#FFB45C"/>
+            <stop offset=".8" stop-color="#FF7A45"/><stop offset="1" stop-color="#FF5D6C"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="2" width="60" height="60" rx="18" fill="url(#bmg)"/>
+        <path d="M18 32a14 14 0 1 1 24 5" fill="none" stroke="#1B1208" stroke-opacity=".24" stroke-width="4" stroke-linecap="round"/>
+        <path d="M27 21.5 43 32 27 42.5Z" fill="#1A1007"/>
+      </svg>
+    </div>
+    <div class="boot-word">bylampa</div>
+    <div class="boot-tag" id="boot-tag">DESKTOP CINEMA · TV</div>
+    <div class="boot-bar"><i></i></div>
+  </section>
+
+  <!-- app chrome -->
+  <div id="app" class="app">
+    <header class="top">
+      <div class="brand">
+        <span class="brand-mark">
+          <svg viewBox="0 0 64 64" width="100%" height="100%" aria-hidden="true">
+            <rect x="2" y="2" width="60" height="60" rx="18" fill="url(#bmg)"/>
+            <path d="M18 32a14 14 0 1 1 24 5" fill="none" stroke="#1B1208" stroke-opacity=".24" stroke-width="4" stroke-linecap="round"/>
+            <path d="M27 21.5 43 32 27 42.5Z" fill="#1A1007"/>
+          </svg>
+        </span>
+        <span class="brand-word">bylampa</span>
+        <span class="brand-badge">TV</span>
+      </div>
+      <div class="top-right">
+        <span class="chip mode-chip"><i></i><span data-i18n="modeChip">TV MODE · BUILT-IN PLAYER</span></span>
+      </div>
+    </header>
+
+    <main id="screens">
+      <!-- ============================== HOME ============================== -->
+      <section class="screen active" id="screen-home" data-screen="home">
+        <div class="home-left">
+          <div class="eyebrow" data-i18n="eyebrow">BYLAMPA TV  ·  YOUR CINEMA, UNPLUGGED</div>
+          <h1 class="hero-title" data-i18n-html="heroTitle">Your cinema,<br>on the <em>big screen.</em></h1>
+          <p class="hero-sub" data-i18n="heroSub">Bylampa brings the catalog, plugins and TorrServer. Press OK and your TV remote does the rest — no browser, no clutter.</p>
+          <div class="home-actions" role="group">
+            <button class="focusable btn btn-primary btn-hero" data-action="open" data-default="1">
+              <span class="btn-play">▶</span><span data-i18n="openBylampa">Open Bylampa</span>
+            </button>
+            <button class="focusable btn btn-secondary" data-action="sources">
+              <span class="btn-dot"></span><span data-i18n="sourcesBtn">Sources &amp; TorrServer</span>
+            </button>
+            <button class="focusable btn btn-secondary" data-action="settings">
+              <span class="btn-dot"></span><span data-i18n="settingsBtn">Settings</span>
+            </button>
+          </div>
+          <div class="features">
+            <div class="feature">
+              <span class="f-ico">4K</span>
+              <div><b data-i18n="f1t">Best quality by default</b><small data-i18n="f1d">CUB catalog with filters and quality badges</small></div>
+            </div>
+            <div class="feature">
+              <span class="f-ico">TS</span>
+              <div><b data-i18n="f2t">TorrServer ready</b><small data-i18n="f2d">Run it on your PC — connect over Wi-Fi</small></div>
+            </div>
+            <div class="feature">
+              <span class="f-ico">+</span>
+              <div><b data-i18n="f3t">Plugins &amp; parsers</b><small data-i18n="f3d">Bylampa's catalog and plugin menu, one click away</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="home-art" aria-hidden="true">
+          <div class="orbits">
+            <span class="ring r1"></span>
+            <span class="ring r2"></span>
+            <span class="ring r3"></span>
+            <span class="tick t1"></span><span class="tick t2"></span><span class="tick t3"></span><span class="tick t4"></span>
+          </div>
+          <div class="poster p1">
+            <div class="poster-top">4K</div>
+            <div class="poster-lines"><i></i><i></i><i></i></div>
+            <div class="poster-name" data-i18n="posterMovies">MOVIES</div>
+          </div>
+          <div class="poster p2">
+            <div class="poster-top hot">LIVE</div>
+            <div class="poster-lines"><i></i><i></i><i></i></div>
+            <div class="poster-name" data-i18n="posterSeries">SERIES</div>
+          </div>
+          <div class="poster p3">
+            <div class="poster-top">HD</div>
+            <div class="poster-lines"><i></i><i></i><i></i></div>
+            <div class="poster-name" data-i18n="posterCartoons">CARTOONS</div>
+          </div>
+          <div class="orb">
+            <div class="orb-play">▶</div>
+          </div>
+          <span class="spark s1"></span><span class="spark s2"></span><span class="spark s3"></span><span class="spark s4"></span>
+        </div>
+      </section>
+
+      <!-- ============================== SOURCES ============================== -->
+      <section class="screen" id="screen-sources" data-screen="sources">
+        <div class="screen-head">
+          <div>
+            <div class="eyebrow" data-i18n="sourcesEyebrow">SETUP  ·  SOURCES</div>
+            <h2 class="screen-title" data-i18n="sourcesTitle">Everything your Bylampa needs.</h2>
+            <p class="screen-sub" data-i18n="sourcesSub">On a TV, TorrServer lives on your computer and streams over Wi-Fi. Set it up once on the PC, then point Bylampa at it.</p>
+          </div>
+          <button class="focusable btn btn-ghost" data-action="back"><span data-i18n="back">← Back</span></button>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card-step">01</div>
+            <h3 data-i18n="srcTsTitle">TorrServer on your network</h3>
+            <p data-i18n="srcTsDesc">Bylampa Desktop on a PC (Linux, Windows or macOS) runs TorrServer for you. On the TV, enter that PC's address below.</p>
+            <label for="ts-url" data-i18n="srcTsLabel">TorrServer address</label>
+            <input id="ts-url" class="focusable input" type="url" inputmode="url" placeholder="http://192.168.0.10:8091" autocomplete="off" spellcheck="false">
+            <div class="card-row">
+              <button class="focusable btn btn-small btn-secondary" data-action="test-ts"><span data-i18n="testBtn">Test connection</span></button>
+              <span class="test-result" id="ts-result"></span>
+            </div>
+            <p class="hint" data-i18n="srcTsHint">Inside Bylampa: Settings → Server → TorrServer → paste the same address. The built-in server in Bylampa Desktop binds to the PC's network and picks the next free port if 8090 is busy.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-step">02</div>
+            <h3 data-i18n="srcParserTitle">Parsers &amp; quality</h3>
+            <p data-i18n="srcParserDesc">Bylampa searches torrent indexers through its parser layer. A Jackett-compatible host like jac.red works out of the box.</p>
+            <label for="parser-url" data-i18n="srcParserLabel">Parser host</label>
+            <input id="parser-url" class="focusable input" type="text" inputmode="url" placeholder="jac.red" autocomplete="off" spellcheck="false">
+            <p class="hint" data-i18n="srcParserHint">Inside Bylampa: Settings → Parser → choose Jackett and enter this host. Quality filters (4K, HDR, WEB-DL) live in the CUB catalog menu.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-step">03</div>
+            <h3 data-i18n="srcPluginsTitle">Plugins &amp; catalog</h3>
+            <p data-i18n="srcPluginsDesc">Bylampa opens in its TV interface with its plugin catalog and CUB source. Enable what you need from Bylampa's own Extensions menu.</p>
+            <ul class="ticks">
+              <li data-i18n="srcPluginsLi1">Extensions and popular plugins live inside Bylampa</li>
+              <li data-i18n="srcPluginsLi2">No subscription-only scrapers are bundled</li>
+              <li data-i18n="srcPluginsLi3">External players aren't available on Tizen — playback stays inside Bylampa</li>
+            </ul>
+            <p class="hint" data-i18n="srcPluginsHint">Bring your own plugin links if you're entitled to use them. The TV shell keeps things light.</p>
+          </article>
+        </div>
+
+        <div class="screen-actions">
+          <button class="focusable btn btn-primary" data-action="save-open"><span class="btn-play">▶</span><span data-i18n="saveAndOpen">Save &amp; open Bylampa</span></button>
+          <span class="hint inline" data-i18n="sourcesFooter">Tip: keep the PC awake while watching — TorrServer streams through it.</span>
+        </div>
+      </section>
+
+      <!-- ============================== SETTINGS ============================== -->
+      <section class="screen" id="screen-settings" data-screen="settings">
+        <div class="screen-head">
+          <div>
+            <div class="eyebrow" data-i18n="settingsEyebrow">PREFERENCES</div>
+            <h2 class="screen-title" data-i18n="settingsTitle">Make it yours.</h2>
+            <p class="screen-sub" data-i18n="settingsSub">Language, launch behaviour and the addresses Bylampa TV remembers for you.</p>
+          </div>
+          <button class="focusable btn btn-ghost" data-action="back"><span data-i18n="back">← Back</span></button>
+        </div>
+
+        <div class="settings-grid">
+          <article class="card">
+            <h3 data-i18n="setLangTitle">Interface language</h3>
+            <p data-i18n="setLangDesc">Bylampa's own interface language is selected inside Bylampa on first launch.</p>
+            <div class="seg" role="group">
+              <button class="focusable seg-btn" data-action="lang-en" data-lang="en">English</button>
+              <button class="focusable seg-btn" data-action="lang-ru" data-lang="ru">Русский</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3 data-i18n="setUrlTitle">Bylampa address</h3>
+            <p data-i18n="setUrlDesc">Where “Open Bylampa” takes you. The default is the official web app.</p>
+            <input id="start-url" class="focusable input" type="url" inputmode="url" placeholder="https://bylampa.online/" autocomplete="off" spellcheck="false">
+            <p class="hint" data-i18n="setUrlHint">If you use a mirror, enter its full address including https://.</p>
+          </article>
+
+          <article class="card">
+            <h3 data-i18n="setAutoTitle">Open Bylampa on start</h3>
+            <p data-i18n="setAutoDesc">Skip the launcher next time. Hold Back during the splash to stay in Bylampa TV.</p>
+            <div class="seg" role="group">
+              <button class="focusable seg-btn" data-action="auto-off" data-auto="0" data-i18n="off">Off</button>
+              <button class="focusable seg-btn" data-action="auto-on" data-auto="1" data-i18n="on">On</button>
+            </div>
+          </article>
+
+          <article class="card card-wide">
+            <h3 data-i18n="setAboutTitle">About Bylampa TV</h3>
+            <p data-i18n="setAboutDesc">A lightweight Tizen web app: one HTML file, one stylesheet, no frameworks. It launches Bylampa and keeps your addresses in one place; plugins, parsers and playback are handled inside Bylampa's TV interface.</p>
+            <div class="shortcut-row">
+              <span class="key">▲ ▼ ◀ ▶</span><span data-i18n="hintMove">Move focus</span>
+              <span class="key">OK</span><span data-i18n="hintOk">Select / edit</span>
+              <span class="key">Back</span><span data-i18n="hintBack">Return</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="screen-actions">
+          <button class="focusable btn btn-primary" data-action="save-settings"><span class="btn-dot"></span><span data-i18n="saveSettings">Save settings</span></button>
+          <button class="focusable btn btn-secondary" data-action="save-open"><span class="btn-play">▶</span><span data-i18n="openBylampa">Open Bylampa</span></button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="remote-hints">
+        <span class="key">▲▼◀▶</span><span data-i18n="footerMove">Navigate</span>
+        <span class="sep"></span>
+        <span class="key ok">OK</span><span data-i18n="footerOk">Select</span>
+        <span class="sep"></span>
+        <span class="key">Back</span><span data-i18n="footerBack">Return</span>
+      </div>
+      <div class="footer-note" data-i18n="footerNote">Community shell · not affiliated with Bylampa's authors</div>
+    </footer>
+
+    <div id="toast" class="toast" role="status"></div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

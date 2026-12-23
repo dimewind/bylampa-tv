@@ -1,0 +1,10 @@
+{
+  "name": "bylampa-tv",
+  "version": "1.0.0",
+  "description": "Bylampa TV — a calm, cinematic launcher for Bylampa on Samsung Tizen TVs",
+  "packageType": "app",
+  "appName": "Bylampa TV",
+  "appPath": "index.html",
+  "keys": ["MediaPlay", "MediaPause", "MediaStop", "MediaFastForward", "MediaRewind", "ColorF0Red", "ColorF1Green", "ColorF2Yellow", "ColorF3Blue"],
+  "evaluateScriptOnDocumentStart": false
+}
